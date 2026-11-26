@@ -1,0 +1,24 @@
+<suite name="Suite">
+
+<listeners>
+
+<listener class-name="Ulitities.Extentreportsmanager"/>
+
+</listeners>
+
+ 
+
+<test thread-count="5" name="Test">
+
+<parameter name="os" value="Window" />
+
+<parameter name="browser"  value="chrome"/>  
+
+<classes>
+<class name="testcases.TCCOO1_TEST"/>
+
+</classes>
+
+</test> <!-- Test -->
+
+</suite> <!-- Suite -->

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-26T12:35:35 IST" name="Suite" finished-at="2026-11-26T12:36:23 IST" duration-ms="47257">
+    <groups>
+      <group name="sanity">
+        <method signature="TCCOO1_TEST.test1()[pri:0, instance:testcases.TCCOO1_TEST@385c9627]" name="test1" class="testcases.TCCOO1_TEST"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-11-26T12:35:35 IST" name="Test" finished-at="2026-11-26T12:36:23 IST" duration-ms="47257">
+      <class name="testcases.TCCOO1_TEST">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testcases.TCCOO1_TEST@385c9627]" started-at="2026-11-26T12:35:35 IST" name="setup" finished-at="2026-11-26T12:35:50 IST" duration-ms="14341" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test1()[pri:0, instance:testcases.TCCOO1_TEST@385c9627]" started-at="2026-11-26T12:35:50 IST" name="test1" finished-at="2026-11-26T12:36:22 IST" duration-ms="32229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="tear()[pri:0, instance:testcases.TCCOO1_TEST@385c9627]" started-at="2026-11-26T12:36:22 IST" name="tear" finished-at="2026-11-26T12:36:23 IST" duration-ms="559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tear -->
+      </class> <!-- testcases.TCCOO1_TEST -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

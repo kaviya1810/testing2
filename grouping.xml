@@ -1,0 +1,22 @@
+<suite name="Suite">
+<test thread-count="5" name="Test">
+
+
+<parameter name="os" value="Window" />
+
+<parameter name="browser"  value="chrome"/>  
+
+<classes>
+<groups>
+<run>
+<include name="sanity"/> 
+<include  name ="regression"/>>
+</run>
+</groups> 
+<class name="testcases.TCCOO1_TEST"/>
+
+</classes>
+
+</test> <!-- Test -->
+
+</suite> <!-- Suite --> 
